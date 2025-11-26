@@ -1,0 +1,4 @@
+cluster_hierarchical,SessionLengthMin,TotalPrompts,AI_AssistanceLevel,SatisfactionRating,EngagementLevel,UsedAgain_Int,count,pct
+0,17.38,4.63,2.61,2.64,3.43,0.71,4545,45.4
+1,17.01,4.49,4.31,4.17,4.34,0.71,4581,45.8
+2,47.52,16.54,3.61,3.53,8.76,0.71,874,8.7

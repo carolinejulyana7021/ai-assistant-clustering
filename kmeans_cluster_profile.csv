@@ -1,0 +1,4 @@
+cluster_kmeans,SessionLengthMin,TotalPrompts,AI_AssistanceLevel,SatisfactionRating,EngagementLevel,UsedAgain_Int,count,pct
+0,16.46,4.3,4.33,4.2,4.28,0.7,4440,44.4
+1,16.38,4.27,2.6,2.59,3.27,0.71,4303,43.0
+2,43.67,14.8,3.48,3.46,8.0,0.71,1257,12.6
